@@ -4,7 +4,7 @@
 This project was developed for [The Data Lab Data Visualisation Competition 2025](https://thedatalab.com/data-visualisation-competition-2025/).
 
 ## 📌 Project Overview
-An analysis of UK transport patterns and the "Co-benefit" impacts of transitioning to Electric Vehicles. This project specifically explores the impact of hitting Net Zero on Traffic Congestion across Scotland.
+ This project specifically explores the impact of hitting Net Zero on Traffic Congestion across Scotland.
 
 ## 🛠️ Tech Stack & Learning Journey
 For this project, I moved away from familiar tools to build a cloud-based data pipeline. This was a significant personal challenge as it was my first time using both of these platforms:
