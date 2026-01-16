@@ -11,7 +11,7 @@ An analysis of UK transport patterns and the "Co-benefit" impacts of transitioni
 
 ## 📊 Final Dashboard
 The final Looker Studio Dashboard is available as a PDF in the `/dashboard` folder.
-[Optional: Link to PDF or Insert Screenshot here]
+
 
 ## 🗄️ Data Sources
 1. **UK Co-benefit Atlas**: Data retrieved from the [Official Google Drive](https://drive.google.com/drive/folders/1-tOEPj2qXFjL_zlr7pmovpzMAAoJnM95). Learn more at the [UK Co-benefits Atlas website](https://ukcobenefitsatlas.net/).
@@ -21,6 +21,4 @@ The final Looker Studio Dashboard is available as a PDF in the `/dashboard` fold
 - **/data**: Contains the manipulated and joined datasets.
 - **/script**: Contains SQL queries and Python/Jupyter notebooks used for data cleaning and transformation.
 
-## 🚀 Key Findings
-- **The 2037 Tipping Point**: The moment where the economic benefits of EVs are outweighed by the "rebound" congestion costs.
-- **Urban vs. Rural**: Populous areas in the Central Belt are projected to see a much sharper increase in local traffic than quieter neighborhoods.
+
