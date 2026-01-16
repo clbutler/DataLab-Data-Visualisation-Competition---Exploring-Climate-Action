@@ -1,4 +1,4 @@
-# DataLab Data Visualisation Competition: Exploring-Climate-Action
+# DataLab Data Visualisation Competition: Exploring Climate Action
 
 ### 🏆 Data Visualisation Competition 2025
 This project was developed for [The Data Lab Data Visualisation Competition 2025](https://thedatalab.com/data-visualisation-competition-2025/).
