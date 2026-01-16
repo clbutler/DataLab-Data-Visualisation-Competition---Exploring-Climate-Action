@@ -1,7 +1,7 @@
 # DataLab-Data-Visualisation-Competition---Exploring-Climate-Action
 
 
-# [Project Title: e.g., Scotland's 2037 Congestion Tipping Point]
+
 
 ### 🏆 Data Visualisation Competition 2025
 This project was developed for [The Data Lab Data Visualisation Competition 2025](https://thedatalab.com/data-visualisation-competition-2025/).
