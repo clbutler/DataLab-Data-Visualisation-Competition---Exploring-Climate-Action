@@ -12,8 +12,8 @@ For this project, I moved away from familiar tools to build a cloud-based data p
 * **BI & Visualisation:** **Looker Studio** (Used to design and host the final interactive dashboard).
 
 ## 🗄️ Data Sources
-1.  **UK Co-benefit Atlas**: Data retrieved from the [shared Google Drive](https://drive.google.com/drive/folders/1-tOEPj2qXFjL_zlr7pmovpzMAAoJnM95). This data is part of the **UK Co-Benefits Atlas** project; you can learn more about their work and methodology at [ukcobenefitsatlas.net](https://ukcobenefitsatlas.net/). 
-    From this source, I utilized:
+1.  **UK Co-benefit Atlas**: Data retrieved from a shared [Google Drive](https://drive.google.com/drive/folders/1-tOEPj2qXFjL_zlr7pmovpzMAAoJnM95). This data is part of the **UK Co-Benefits Atlas** project; you can learn more about their work and methodology at [ukcobenefitsatlas.net](https://ukcobenefitsatlas.net/). 
+    From this source, I utilised:
     * **Level 3 Data:** The primary atlas co-benefit datasets.
     * **Lookup Data:** To link small area codes to local authorities and population statistics.
     * **Shapefiles:** To enable geospatial analysis and mapping.
